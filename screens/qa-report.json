@@ -35,7 +35,7 @@
     "h1": 1,
     "sw": 390,
     "iw": 390,
-    "overflowRight": 24,
+    "overflowRight": 25,
     "overflowSamples": [
       "tape ticket-tape",
       "marq",
@@ -57,7 +57,7 @@
     "boxReplayRunClass": true,
     "flipOn": true,
     "trackTab": true,
-    "accordionOpen": false,
+    "accordionOpen": true,
     "faqOpen": true,
     "mobileMenu": true
   }

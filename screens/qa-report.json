@@ -4,15 +4,15 @@
     "h1": 1,
     "sw": 1440,
     "iw": 1440,
-    "overflowRight": 14,
+    "overflowRight": 13,
     "overflowSamples": [
       "parcels-track",
       "parcel alt",
       "parcel",
       "marq",
       "marq-item",
-      "marq-dot",
       "SPAN",
+      "marq-dot",
       "fragile"
     ],
     "clipped": 0,
@@ -35,7 +35,7 @@
     "h1": 1,
     "sw": 390,
     "iw": 390,
-    "overflowRight": 22,
+    "overflowRight": 24,
     "overflowSamples": [
       "marq",
       "marq-item",

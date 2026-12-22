@@ -272,7 +272,7 @@
         }
         var cell = (r.cells || [])[i];
         if (!cell) return '';
-        return '<div class="mslot"><span class="mslot-time">' + esc(r.time) + '</span><div class="mslot-card">' +
+        return '<div class="mslot"><span class="mslot-time">' + esc(r.time) + '</span><div class="mslot-card has-about">' +
           '<div class="mslot-title">' + esc(cell.title) + '</div>' +
           (cell.by ? '<div class="mslot-by">' + esc(cell.by) + '</div>' : '') +
           (cell.about ? '<button class="session-more" type="button" aria-expanded="false">' + esc(moreLabel) +

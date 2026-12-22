@@ -280,7 +280,7 @@ h1,h2,h3,h4,p{margin:0}
 .schedule-tr{border-bottom:1px dashed var(--brown-light);background:#fff}
 .schedule-tr:last-child{border-bottom:0}
 .schedule-tr.brk{background:var(--cream-2)}
-.schedule-time{padding:18px 20px;font-family:var(--mono);font-weight:700;font-size:13px;line-height:1.45;white-space:nowrap;font-variant-numeric:tabular-nums}
+.schedule-time{padding:18px 20px;font-family:var(--mono);font-weight:700;font-size:13px;line-height:1.45;white-space:normal;font-variant-numeric:tabular-nums;overflow-wrap:anywhere}
 .schedule-all{grid-column:span 3;padding:18px 20px;display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 12px}
 .schedule-all-title{font-size:15px;font-weight:700}
 .schedule-all-by{font-size:13px;color:var(--muted);font-weight:600}

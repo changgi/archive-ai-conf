@@ -145,8 +145,8 @@ h1,h2,h3,h4,p{margin:0}
 }
 @keyframes lid-open{
   0%{transform:rotateX(0)}
-  55%{transform:rotateX(128deg)}
-  100%{transform:rotateX(106deg)}
+  55%{transform:rotateX(162deg)}
+  100%{transform:rotateX(150deg)}
 }
 @keyframes shadow-in{
   0%,30%{opacity:0;transform:scale(.5)}
@@ -479,7 +479,7 @@ details[open] .plus{transform:rotate(45deg)}
   .flipin,.navlink,.plus,.about-wrap,.js .reveal{transition:none!important}
   .js .reveal{opacity:1;transform:none}
   .run .rig{animation:none!important;transform:rotateX(-20deg) rotateY(-30deg)}
-  .run .lid{animation:none!important;transform:rotateX(106deg)}
+  .run .lid{animation:none!important;transform:rotateX(150deg)}
   .run .box-shadow{animation:none!important;opacity:1}
   .run .ico{animation:none!important;opacity:1;transform:translate(var(--ix),var(--iy)) rotate(var(--r))}
   .ico{opacity:1;transform:translate(var(--ix),var(--iy)) rotate(var(--r))}

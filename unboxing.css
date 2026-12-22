@@ -137,8 +137,7 @@ h1,h2,h3,h4,p{margin:0}
 .run .ico{animation:ico-pop .62s cubic-bezier(.2,.9,.25,1.25) var(--delay,1.85s) both,ico-drift 6s ease-in-out calc(var(--delay,1.85s) + .62s) infinite}
 
 @keyframes rig-in{
-  0%{opacity:0;transform:translate(-520px,-40px) rotate(-38deg) rotateX(-30deg) rotateY(-46deg) scale(.75)}
-  22%{opacity:1}
+  0%{transform:translate(-520px,-40px) rotate(-38deg) rotateX(-30deg) rotateY(-46deg) scale(.75)}
   52%{transform:translate(0,-68px) rotate(5deg) rotateX(-24deg) rotateY(-32deg) scale(.96)}
   68%{transform:translate(0,4px) rotate(-2deg) rotateX(-20deg) rotateY(-30deg) scale(1.04)}
   82%{transform:translate(0,-12px) rotate(0) rotateX(-20deg) rotateY(-30deg) scale(.99)}

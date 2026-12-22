@@ -24,28 +24,61 @@
     "cream2": "#F3EADF",
     "muted": "#5E4E40"
   },
-  "brand": { "mark": "mic", "name": "AI LECTURE", "sub": "ARCHIVE × AI SEMINAR" },
+  "brand": {
+    "mark": "mic",
+    "name": "AI LECTURE",
+    "sub": "ARCHIVE × AI SEMINAR"
+  },
   "countdown": {
     "target": "2027-01-01T00:00:00+09:00",
     "label": "2027 시즌 개봉까지",
     "bandTitle": "다음 강연 상자 개봉까지",
-    "units": ["일", "시간", "분", "초"],
-    "topCta": { "label": "강의 포털 보기", "href": "https://kofiu.archives.ai.kr/" },
-    "bandCta": { "label": "강의 포털 열기", "href": "https://kofiu.archives.ai.kr/" }
+    "units": [
+      "일",
+      "시간",
+      "분",
+      "초"
+    ],
+    "topCta": {
+      "label": "강의 포털 보기",
+      "href": "https://kofiu.archives.ai.kr/"
+    },
+    "bandCta": {
+      "label": "강의 포털 열기",
+      "href": "https://kofiu.archives.ai.kr/"
+    }
   },
   "nav": [
-    { "label": "Overview", "href": "#mission" },
-    { "label": "Modules", "href": "#modules" },
-    { "label": "Curriculum", "href": "#tracks" },
-    { "label": "Hub", "href": "#hub" },
-    { "label": "FAQ", "href": "#faq" }
+    {
+      "label": "Overview",
+      "href": "#mission"
+    },
+    {
+      "label": "Modules",
+      "href": "#modules"
+    },
+    {
+      "label": "Curriculum",
+      "href": "#tracks"
+    },
+    {
+      "label": "Hub",
+      "href": "#hub"
+    },
+    {
+      "label": "FAQ",
+      "href": "#faq"
+    }
   ],
-  "navCta": { "label": "강의 포털 열기", "href": "https://kofiu.archives.ai.kr/" },
+  "navCta": {
+    "label": "강의 포털 열기",
+    "href": "https://kofiu.archives.ai.kr/"
+  },
   "hero": {
     "kicker": "송창기 · 기록관리 AI 강연 시리즈 2026–2027",
     "titleTop": "UNBOXING",
     "titleAccent": "AI LECTURE",
-    "tagline": "기록관리 현장의 AI 도구·하네스·실무 자동화를\n한 상자씩 풀어 보여 드립니다.",
+    "tagline": "기록관리 현장의 AI 도구·하네스를\n강연장에서 바로 쓰게.",
     "ticket": {
       "label1": "최근 특강",
       "value1": "2026.12.21",
@@ -55,35 +88,98 @@
       "sub2": "전 직원 · 온나라 PC영상회의 · 고유 참석 50명"
     },
     "actions": [
-      { "label": "커리큘럼 보기", "href": "#tracks" },
-      { "label": "강연 모듈 보기", "href": "#modules" }
+      {
+        "label": "커리큘럼 보기",
+        "href": "#tracks"
+      },
+      {
+        "label": "강연 모듈 보기",
+        "href": "#modules"
+      }
     ],
     "replayLabel": "상자 다시 열기",
     "box": {
       "topline": "UNBOXING",
-      "face": ["AI", "LECTURE"],
+      "face": [
+        "AI",
+        "LECTURE"
+      ],
       "subline": "2026–2027",
       "left": "KEYNOTE",
       "right": "HANDS-ON",
       "back": "ARCHIVE",
       "lid": "2026",
       "icons": [
-        { "name": "mic", "x": -214, "y": -150, "r": -8 },
-        { "name": "quiz", "x": 200, "y": -152, "r": 9, "inv": true },
-        { "name": "doc", "x": -238, "y": 22, "r": 6 },
-        { "name": "chat", "x": 232, "y": 28, "r": -6 },
-        { "name": "film", "x": -190, "y": 168, "r": -10 },
-        { "name": "chart", "x": 188, "y": 172, "r": 8 },
-        { "name": "shield", "x": -74, "y": -212, "r": -5, "pink": true },
-        { "name": "spark", "x": 66, "y": -210, "r": 6 }
+        {
+          "name": "mic",
+          "x": -214,
+          "y": -150,
+          "r": -8
+        },
+        {
+          "name": "quiz",
+          "x": 200,
+          "y": -152,
+          "r": 9,
+          "inv": true
+        },
+        {
+          "name": "doc",
+          "x": -238,
+          "y": 22,
+          "r": 6
+        },
+        {
+          "name": "chat",
+          "x": 232,
+          "y": 28,
+          "r": -6
+        },
+        {
+          "name": "film",
+          "x": -190,
+          "y": 168,
+          "r": -10
+        },
+        {
+          "name": "chart",
+          "x": 188,
+          "y": 172,
+          "r": 8
+        },
+        {
+          "name": "shield",
+          "x": -74,
+          "y": -212,
+          "r": -5,
+          "pink": true
+        },
+        {
+          "name": "spark",
+          "x": 66,
+          "y": -210,
+          "r": 6
+        }
       ]
     },
-    "marquee": ["UNBOXING AI LECTURE", "FIU 120분 특강", "53장 이미지 완결판", "고유 참석 50명", "HANDLE WITH CURIOSITY"]
+    "marquee": [
+      "UNBOXING AI LECTURE",
+      "FIU 120분 특강",
+      "53장 이미지 완결판",
+      "고유 참석 50명",
+      "HANDLE WITH CURIOSITY"
+    ]
   },
   "mission": {
     "tag": "PROGRAM MISSION",
-    "stamp": ["SIZE 60", "MAX 20KG"],
-    "headingLines": ["기록관리 현장의 AI를", "강연장에서 바로 쓰게"],
+    "stamp": [
+      "SIZE 60",
+      "MAX 20KG"
+    ],
+    "headingLines": [
+      "기록관리 현장의 AI를",
+      "강연장에서 바로 쓰게"
+    ],
     "lead": "2026년 12월 21일 금융정보분석원(FIU) 전 직원 120분 특강을 마쳤습니다. 고유 참석 50명, 퀴즈 11명, 심층 평가 81/100. 현장에서 쓰는 도구로 증명하는 강연입니다.",
     "cardTitle": "이 강연 상자에는 무엇이 들었나",
     "cardParagraphs": [
@@ -91,7 +187,11 @@
       "온라인 눈높이 — 큰 글자, 이미지 중심·출처 표기, 개발자 용어 없이 복사해 쓰는 프롬프트 12종과 자연어 엑셀 분석. 최종 덱은 53장 이미지 완결판 PPTX(66.3MB)와 47장 웹 덱, 56쪽 발표 스크립트.",
       "강연 당일 실측 — 고유 참석 50명 · 퀴즈 11명 · 심층 평가 81/100. 온나라 PC 영상회의 화면 공유가 막혀 오프라인 캡처 슬라이드와 포털 QR(kofiu.archives.ai.kr)로 전환해 마쳤습니다."
     ],
-    "marquee": ["FRAGILE", "LIVE LECTURE", "HANDLE WITH CURIOSITY"]
+    "marquee": [
+      "FRAGILE",
+      "LIVE LECTURE",
+      "HANDLE WITH CURIOSITY"
+    ]
   },
   "tools": {
     "id": "modules",
@@ -112,10 +212,20 @@
             "desc": "2026.12.21 · 금융정보분석원(FIU) · 고유 참석 50명 · 심층 평가 81/100",
             "backTitle": "생성형 인공지능(AI) 활용 역량 강화",
             "backBody": "2026-12-21 14:00–16:00, 금융정보분석원(FIU) 전 직원 대상 온나라 PC영상회의 특강. 공식 주제 「생성형 인공지능(AI) 활용 역량 강화」. 최종 덱은 53장 이미지 완결판 PPTX(66.3MB)·47장 웹 덱, 56쪽 발표 스크립트(본편 75분+Q&A 45분). 고유 참석 50명·퀴즈 11명·심층 평가 81/100.",
-            "facts": ["53장 이미지 완결판", "고유 참석 50명", "심층 평가 81/100"],
+            "facts": [
+              "53장 이미지 완결판",
+              "고유 참석 50명",
+              "심층 평가 81/100"
+            ],
             "links": [
-              { "label": "강의 포털", "href": "https://kofiu.archives.ai.kr/" },
-              { "label": "업무 하네스", "href": "https://kofiu.archives.ai.kr/harness/" }
+              {
+                "label": "강의 포털",
+                "href": "https://kofiu.archives.ai.kr/"
+              },
+              {
+                "label": "업무 하네스",
+                "href": "https://kofiu.archives.ai.kr/harness/"
+              }
             ]
           },
           {
@@ -127,9 +237,16 @@
             "desc": "공공AX 언컨퍼런스 2026(UC137) 발제 주제 · 경험 나눔 30분",
             "backTitle": "고문서부터 기록물관리기준표까지 — 공무원이 만든 기록관리 MCP 3종 실전 운영기",
             "backBody": "공공AX 언컨퍼런스 2026 참가번호 UC137로 올린 발제 주제(#t/56, 경험 나눔 30분). 고문서 archive-tools·43채널 korea-archive-mcp·보존기간 archive-bm-tools MCP 3종의 실측 비교표와 Builder v1.0 /health 연동을 한 화면에 담은 현장 허브로 준비했습니다.",
-            "facts": ["MCP 3종", "#AI 에이전트 · #행정문서", "공공AX UC137"],
+            "facts": [
+              "MCP 3종",
+              "#AI 에이전트 · #행정문서",
+              "공공AX UC137"
+            ],
             "links": [
-              { "label": "발제 제안 허브", "href": "https://changgi.archives.ai.kr/public-ax.html" }
+              {
+                "label": "발제 제안 허브",
+                "href": "https://changgi.archives.ai.kr/public-ax.html"
+              }
             ]
           },
           {
@@ -141,9 +258,16 @@
             "desc": "공공AX 언컨퍼런스 2026(UC137) 발제 주제 · 고민 상담 30분",
             "backTitle": "공공 기록·규정 데이터를 AI 에이전트에 연결할 때 — 저작권·정확성·망분리 고민",
             "backBody": "공공 기록과 규정 데이터를 AI 에이전트에 연결할 때 부딪히는 저작권·정확성·망분리 3대 쟁점을 카드로 정리하고 토론 질문 6개로 이어지는 고민 상담 세션(#t/58). 0바이트 마스킹·3단계 원복 사례를 함께 다룹니다.",
-            "facts": ["저작권 · 정확성 · 망분리", "토론 질문 6개", "0B 마스킹 사례"],
+            "facts": [
+              "저작권 · 정확성 · 망분리",
+              "토론 질문 6개",
+              "0B 마스킹 사례"
+            ],
             "links": [
-              { "label": "발제 제안 허브", "href": "https://changgi.archives.ai.kr/public-ax.html" }
+              {
+                "label": "발제 제안 허브",
+                "href": "https://changgi.archives.ai.kr/public-ax.html"
+              }
             ]
           },
           {
@@ -155,7 +279,11 @@
             "desc": "기록관리 현장의 융합 사례를 나누는 강연회 — 기획 · 운영",
             "backTitle": "기록융합강연회",
             "backBody": "2026년 기록관리 현장에서 송창기가 직접 기획하고 운영한 기록융합강연회입니다. 기록과 여러 분야가 만나는 융합 사례를 나누는 강연의 자리로 운영했습니다.",
-            "facts": ["기획 · 운영 직접", "기록 × 융합", "2026"],
+            "facts": [
+              "기획 · 운영 직접",
+              "기록 × 융합",
+              "2026"
+            ],
             "links": []
           }
         ]
@@ -173,10 +301,20 @@
             "desc": "FIU 업무 하네스 — R1~R13 규칙 · 7대 금융법 63조문 · 6개 기관 52건→23경보",
             "backTitle": "무전송 분석기 — kofiu-harness",
             "backBody": "엑셀·CSV를 서버로 보내지 않고 브라우저 안에서 R1~R13 규칙과 자금 생애주기를 계산하는 무전송 분석기. 3단 민감도 프리셋, 3기관 1클릭 프리셋(금융정보분석원 52건→23경보·관세청 9건→3경보·공정위 10건→3경보), 0B 무전송 실증 모니터. 6개 기관 통합 시연 52건→23경보·51ms.",
-            "facts": ["R1~R13 규칙", "7대 금융법 63조문", "51ms · 23경보"],
+            "facts": [
+              "R1~R13 규칙",
+              "7대 금융법 63조문",
+              "51ms · 23경보"
+            ],
             "links": [
-              { "label": "무전송 분석기", "href": "https://kofiu.archives.ai.kr/harness/" },
-              { "label": "강의 포털", "href": "https://kofiu.archives.ai.kr/" }
+              {
+                "label": "무전송 분석기",
+                "href": "https://kofiu.archives.ai.kr/harness/"
+              },
+              {
+                "label": "강의 포털",
+                "href": "https://kofiu.archives.ai.kr/"
+              }
             ]
           },
           {
@@ -188,9 +326,16 @@
             "desc": "다중 시트 xlsx → 비식별화·복원 xlsx · 네트워크 요청 0건",
             "backTitle": "0바이트 개인정보 마스킹기",
             "backBody": "동일 인물·계좌를 파일 간 같은 가명 코드로 일관 치환하고 법인·ATM·날짜·금액은 보존합니다. 다중 시트 .xlsx를 <원본명>_비식별화.xlsx·_복원.xlsx로 내려받고 3단계 원클릭 복호화. 개인정보 비식별 처리 확인서 .doc 생성, 외부 전송 0바이트.",
-            "facts": ["동일 가명 일관 치환", "3단계 원복", "0 B 외부 전송"],
+            "facts": [
+              "동일 가명 일관 치환",
+              "3단계 원복",
+              "0 B 외부 전송"
+            ],
             "links": [
-              { "label": "마스킹기 열기", "href": "https://kofiu.archives.ai.kr/harness/#masker" }
+              {
+                "label": "마스킹기 열기",
+                "href": "https://kofiu.archives.ai.kr/harness/#masker"
+              }
             ]
           },
           {
@@ -202,10 +347,20 @@
             "desc": "2부 고문서 사례 — 원문·현대어·빈칸 추정으로 읽는 1870년 기록",
             "backTitle": "1870년 소문기 — 금융 대차 고문서",
             "backBody": "1870년 소문기(금융 대차) 기록을 현대어 요약과 빈칸(□) 추정으로 함께 읽는 2부 사례 모듈입니다. archive-tools의 curation_lacuna가 원문을 덮지 않고 빈칸 후보에 근거와 신뢰도를 붙입니다.",
-            "facts": ["1870년 소문기", "빈칸(□) 추정", "2부 사례"],
+            "facts": [
+              "1870년 소문기",
+              "빈칸(□) 추정",
+              "2부 사례"
+            ],
             "links": [
-              { "label": "1분 체험실", "href": "https://archive-tools-web.archives.ai.kr/presentation/studio.html" },
-              { "label": "archive-tools", "href": "https://archive-tools-web.archives.ai.kr/presentation/" }
+              {
+                "label": "1분 체험실",
+                "href": "https://archive-tools-web.archives.ai.kr/presentation/studio.html"
+              },
+              {
+                "label": "archive-tools",
+                "href": "https://archive-tools-web.archives.ai.kr/presentation/"
+              }
             ]
           },
           {
@@ -217,9 +372,16 @@
             "desc": "60초 퀴즈 · 이수 확인서 · 실전 실습 미션 5종 · 인증 코드",
             "backTitle": "60초 퀴즈 · 실전 실습 미션 5종",
             "backBody": "5문항 즉시 채점·해설과 A4 이수 확인서(워드·한글·PDF), 실전 실습 미션 5종 0.4초 자동 채점 → 5/5 수료 배지·인증 코드·리포트까지. 12-21 특강에서는 11명이 퀴즈에 응답했습니다.",
-            "facts": ["60초 퀴즈 5문항", "실습 미션 5종", "이수 확인서 .doc"],
+            "facts": [
+              "60초 퀴즈 5문항",
+              "실습 미션 5종",
+              "이수 확인서 .doc"
+            ],
             "links": [
-              { "label": "퀴즈 페이지", "href": "https://kofiu.archives.ai.kr/quiz/" }
+              {
+                "label": "퀴즈 페이지",
+                "href": "https://kofiu.archives.ai.kr/quiz/"
+              }
             ]
           },
           {
@@ -231,10 +393,20 @@
             "desc": "프롬프트 12종 빌더 · 부서별 추천기 · 자연어 엑셀 분석",
             "backTitle": "프롬프트 12종 · 프롬프트 빌더",
             "backBody": "현업 눈높이에 맞춘 프롬프트 12종 빌더와 부서별 추천기. 자연어로 엑셀을 분석하는 실습과 함께 '복사해서 오늘 바로 쓰는' 프롬프트로 구성했습니다.",
-            "facts": ["프롬프트 12종", "부서별 추천기", "자연어 엑셀 분석"],
+            "facts": [
+              "프롬프트 12종",
+              "부서별 추천기",
+              "자연어 엑셀 분석"
+            ],
             "links": [
-              { "label": "프롬프트 12종", "href": "https://kofiu.archives.ai.kr/prompts/" },
-              { "label": "실습", "href": "https://kofiu.archives.ai.kr/practice/" }
+              {
+                "label": "프롬프트 12종",
+                "href": "https://kofiu.archives.ai.kr/prompts/"
+              },
+              {
+                "label": "실습",
+                "href": "https://kofiu.archives.ai.kr/practice/"
+              }
             ]
           }
         ]
@@ -252,10 +424,20 @@
             "desc": "@lecture_qna — 카카오톡 채널 · 웹 보드 qna.archives.ai.kr · 강사 콘솔 /host",
             "backTitle": "@lecture_qna — 강연 실시간 Q&A",
             "backBody": "카카오톡 채널 @lecture_qna(송창기 강연 실시간 Q&A)와 웹 보드(qna.archives.ai.kr)가 같은 저장소를 보는 강연 실시간 Q&A. 카톡 질문이 웹 보드에 카톡 UI처럼 보이고 강사는 /host에서 실시간 확인·송출. 12-21 FIU 특강 첫 실사용, 예상 Q&A 26문항.",
-            "facts": ["예상 Q&A 26문항", "강사 콘솔 /host", "12-21 FIU 첫 실사용"],
+            "facts": [
+              "예상 Q&A 26문항",
+              "강사 콘솔 /host",
+              "12-21 FIU 첫 실사용"
+            ],
             "links": [
-              { "label": "웹 보드", "href": "https://qna.archives.ai.kr/" },
-              { "label": "@lecture_qna 채널", "href": "http://pf.kakao.com/_wtexmX" }
+              {
+                "label": "웹 보드",
+                "href": "https://qna.archives.ai.kr/"
+              },
+              {
+                "label": "@lecture_qna 채널",
+                "href": "http://pf.kakao.com/_wtexmX"
+              }
             ]
           },
           {
@@ -267,9 +449,16 @@
             "desc": "PDF·PPTX·DOCX·HWP·HWPX 파싱 · 화면 동기화 p50 17ms",
             "backTitle": "lecpage-qr-sync v3.0.0",
             "backBody": "교재(PDF·PPTX·DOCX·HWP 5.0·HWPX·TXT)를 참여형 강의 사이트로 바꾸고, QR로 들어온 청중 화면이 발표자와 같은 장을 보게 동기화(p50 17ms). 실시간 퀴즈 막대그래프·한 줄 소감 보드·독립 HTML 내보내기, 175건 테스트 통과.",
-            "facts": ["p50 17ms", "v3.0.0", "175건 테스트"],
+            "facts": [
+              "p50 17ms",
+              "v3.0.0",
+              "175건 테스트"
+            ],
             "links": [
-              { "label": "라이브 열기", "href": "https://changgi.github.io/lecpage-qr-sync/" }
+              {
+                "label": "라이브 열기",
+                "href": "https://changgi.github.io/lecpage-qr-sync/"
+              }
             ]
           },
           {
@@ -281,10 +470,20 @@
             "desc": "강의 포털 kofiu.archives.ai.kr — 하네스 · 프롬프트 · 퀴즈 · 강연자 콘솔 · 시각 가이드",
             "backTitle": "강의 포털 — kofiu.archives.ai.kr",
             "backBody": "FIU 특강을 위해 만든 강의 포털. Ctrl+K 통합검색과 부서 추천기, /harness/ 무전송 분석기·마스킹기, /prompts/ 프롬프트 12종, /quiz/·/practice/, /presenter/ 강연자 콘솔, /harness/visual-guide.html 시각 가이드 10장. 라이브 13면 100.0 A+.",
-            "facts": ["13개 화면", "Ctrl+K 통합검색", "강연자 콘솔 /presenter/"],
+            "facts": [
+              "13개 화면",
+              "Ctrl+K 통합검색",
+              "강연자 콘솔 /presenter/"
+            ],
             "links": [
-              { "label": "강의 포털", "href": "https://kofiu.archives.ai.kr/" },
-              { "label": "시각 가이드", "href": "https://kofiu.archives.ai.kr/harness/visual-guide.html" }
+              {
+                "label": "강의 포털",
+                "href": "https://kofiu.archives.ai.kr/"
+              },
+              {
+                "label": "시각 가이드",
+                "href": "https://kofiu.archives.ai.kr/harness/visual-guide.html"
+              }
             ]
           },
           {
@@ -296,9 +495,16 @@
             "desc": "FIU 25주년 인트로 42.43초 · 시네마 키네틱 51초 · 〈화룡진군〉 1분 54초",
             "backTitle": "특강 인트로 영상 3종",
             "backBody": "특강 포털 #intro에서 재생되는 인트로 영상 3종 — FIU 25주년 인트로 42.43초(ko-KR-InJoonNeural 내레이션), 시네마 키네틱 51초, 〈화룡진군〉 개조식 브리핑 1분 54초(102 BPM·14카드).",
-            "facts": ["42.43초 인트로", "51초 시네마 키네틱", "1분 54초 〈화룡진군〉"],
+            "facts": [
+              "42.43초 인트로",
+              "51초 시네마 키네틱",
+              "1분 54초 〈화룡진군〉"
+            ],
             "links": [
-              { "label": "강의 포털 #intro", "href": "https://kofiu.archives.ai.kr/" }
+              {
+                "label": "강의 포털 #intro",
+                "href": "https://kofiu.archives.ai.kr/"
+              }
             ]
           }
         ]
@@ -313,9 +519,21 @@
     "timeHead": "편성",
     "moreLabel": "상세 소개",
     "columns": [
-      { "code": "TRACK A", "title": "AI FOUNDATION", "desc": "AI 지형 · 도구 · 비서 · 인프라" },
-      { "code": "TRACK B", "title": "RECORDS & HARNESS", "desc": "기록 검색 · 고문서 · 하네스 · 엑셀 분석" },
-      { "code": "TRACK C", "title": "LIVE PRACTICE", "desc": "무전송 시연 · 퀴즈 · Q&A · 수료" }
+      {
+        "code": "TRACK A",
+        "title": "AI FOUNDATION",
+        "desc": "AI 지형 · 도구 · 비서 · 인프라"
+      },
+      {
+        "code": "TRACK B",
+        "title": "RECORDS & HARNESS",
+        "desc": "기록 검색 · 고문서 · 하네스 · 엑셀 분석"
+      },
+      {
+        "code": "TRACK C",
+        "title": "LIVE PRACTICE",
+        "desc": "무전송 시연 · 퀴즈 · Q&A · 수료"
+      }
     ],
     "rows": [
       {
@@ -340,7 +558,10 @@
       },
       {
         "time": "휴식 · 10분",
-        "all": { "title": "휴식", "by": "10분" }
+        "all": {
+          "title": "휴식",
+          "by": "10분"
+        }
       },
       {
         "time": "2부 · 50분",
@@ -391,15 +612,51 @@
     "cardTitle": "DESTINATION",
     "cardSub": "받는 곳",
     "code": "LEKT-2026-121",
-    "stamp": ["2026", "LECTURE"],
-    "action": { "label": "강의 포털 열기", "href": "https://kofiu.archives.ai.kr/" },
+    "stamp": [
+      "2026",
+      "LECTURE"
+    ],
+    "action": {
+      "label": "강의 포털 열기",
+      "href": "https://kofiu.archives.ai.kr/"
+    },
     "rows": [
-      { "label": "강의 포털", "value": "kofiu.archives.ai.kr", "href": "https://kofiu.archives.ai.kr/", "sub": "13개 화면 · 강의 덱 · 하네스" },
-      { "label": "Q&A 채널", "value": "pf.kakao.com/_wtexmX — @lecture_qna", "href": "http://pf.kakao.com/_wtexmX", "sub": "카카오톡 채널 · 송창기 강연 실시간 Q&A" },
-      { "label": "Q&A 보드", "value": "qna.archives.ai.kr", "href": "https://qna.archives.ai.kr/", "sub": "카톡 UI 웹 보드 · 강사 콘솔 /host" },
-      { "label": "교재 도구", "value": "lecpage-qr-sync", "href": "https://changgi.github.io/lecpage-qr-sync/", "sub": "교재 → 참여형 강의 페이지 · QR 동기화" },
-      { "label": "발제 허브", "value": "공공AX 2026 발제 제안 허브", "href": "https://changgi.archives.ai.kr/public-ax.html", "sub": "UC137 · #t/56 · #t/58" },
-      { "label": "포트폴리오", "value": "changgi.archives.ai.kr", "href": "https://changgi.archives.ai.kr/", "sub": "228점 전시장 · 강의·자문 의뢰" }
+      {
+        "label": "강의 포털",
+        "value": "kofiu.archives.ai.kr",
+        "href": "https://kofiu.archives.ai.kr/",
+        "sub": "13개 화면 · 강의 덱 · 하네스"
+      },
+      {
+        "label": "Q&A 채널",
+        "value": "pf.kakao.com/_wtexmX — @lecture_qna",
+        "href": "http://pf.kakao.com/_wtexmX",
+        "sub": "카카오톡 채널 · 송창기 강연 실시간 Q&A"
+      },
+      {
+        "label": "Q&A 보드",
+        "value": "qna.archives.ai.kr",
+        "href": "https://qna.archives.ai.kr/",
+        "sub": "카톡 UI 웹 보드 · 강사 콘솔 /host"
+      },
+      {
+        "label": "교재 도구",
+        "value": "lecpage-qr-sync",
+        "href": "https://changgi.github.io/lecpage-qr-sync/",
+        "sub": "교재 → 참여형 강의 페이지 · QR 동기화"
+      },
+      {
+        "label": "발제 허브",
+        "value": "공공AX 2026 발제 제안 허브",
+        "href": "https://changgi.archives.ai.kr/public-ax.html",
+        "sub": "UC137 · #t/56 · #t/58"
+      },
+      {
+        "label": "포트폴리오",
+        "value": "changgi.archives.ai.kr",
+        "href": "https://changgi.archives.ai.kr/",
+        "sub": "228점 전시장 · 강의·자문 의뢰"
+      }
     ]
   },
   "faq": {

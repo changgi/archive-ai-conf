@@ -79,7 +79,7 @@ window.UNBOXING_SITE = {
   "kicker": "송창기 · 기록관리 AI 강연 시리즈 2026–2027",
   "titleTop": "UNBOXING",
   "titleAccent": "AI LECTURE",
-  "tagline": "기록관리 현장의 AI 도구·하네스·실무 자동화를\n한 상자씩 풀어 보여 드립니다.",
+  "tagline": "기록관리 현장의 AI 도구·하네스를\n강연장에서 바로 쓰게.",
   "ticket": {
    "label1": "최근 특강",
    "value1": "2026.12.21",

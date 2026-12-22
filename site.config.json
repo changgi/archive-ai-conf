@@ -9,7 +9,8 @@
     "ogTitle": "UNBOXING AI LECTURE — 송창기 기록관리 AI 특강·세미나",
     "ogDescription": "기록관리 현장의 AI 도구·하네스·실무 자동화를 한 상자씩 풀어 보여 드립니다.",
     "ogFoot": "UNBOXING AI LECTURE · ARCHIVE × AI SEMINAR",
-    "baseUrl": ""
+    "baseUrl": "https://lecture.archives.ai.kr/",
+    "canonical": "https://lecture.archives.ai.kr/"
   },
   "theme": {
     "paper": "#EAE6DF",
